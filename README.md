@@ -1,114 +1,115 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Dhanush — Engineering systems that show their work" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Dhanush — AI systems and backend engineering" width="100%" />
   <br />
-  <a href="https://dhanush-portfolio-topaz.vercel.app"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/dhanush-anbu-458651351/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/dhanush708"><strong>GitHub</strong></a>
+  <a href="https://dhanush-portfolio-topaz.vercel.app">PORTFOLIO ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/dhanush-anbu-458651351/">LINKEDIN ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/dhanush708">GITHUB ↗</a>
 </div>
 
 ---
 
-## Hey, I'm Dhanush.
+## Profile
 
-I'm an **Artificial Intelligence & Data Science undergraduate at Karpagam College of Engineering**. I build software around a question I keep coming back to:
+I'm an **Artificial Intelligence & Data Science engineering undergraduate** focused on AI infrastructure, backend systems, and applied machine learning.
 
-> **Can a system explain what it did, show the evidence behind it, and know when it should stop?**
+I build local-first runtimes, computer-vision pipelines, and decision-support systems. My interest is in the engineering beneath the demo: execution boundaries, data integrity, deterministic behaviour, testability, and failure handling.
 
-My work spans local-first AI runtimes, applied computer vision, decision-support systems, backend engineering, and software testing. I care about the engineering underneath the demo: data flow, failure handling, measurable behaviour, and honest limitations.
+**Current direction:** reliable AI runtimes · entity resolution · data-intensive backend systems.
 
-## Selected work
+## Selected systems
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/dhanush708/ALOY-Core">01 · ALOY</a></h3>
-      <p><strong>Local-first AI runtime</strong></p>
-      <p>A locally operated AI companion and agent runtime built around an asynchronous event-driven core. It combines model routing, hybrid memory retrieval (SQLite FTS5 + vector search), multi-agent state machines, and permission-gated tools.</p>
-      <p><sub>Python · FastAPI · Ollama · SQLite · FTS5 · Vector retrieval</sub></p>
-      <p><em>ALOY's source code lives in ALOY-Core; the <a href="https://github.com/dhanush708/ALOY">ALOY repository</a> contains its public project documentation.</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/dhanush708/VisionVault-AI">02 · VisionVault AI</a></h3>
-      <p><strong>Computer-vision-guided video optimisation</strong></p>
-      <p>Analyses sampled video frames across motion, noise, sharpness, brightness, entropy, and scene complexity, then drives an FFmpeg H.265 compression workflow with quality comparison using SSIM and PSNR.</p>
-      <p><sub>Python · FastAPI · React · OpenCV · FFmpeg · H.265</sub></p>
-      <p><a href="https://vision-vault-ai.vercel.app">Live demo</a> · <em>The Real-ESRGAN-style enhancement stages are simulated; they are not actual model inference.</em></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/dhanush708/energy-resilience-decision-engine">03 · Energy Resilience Decision Engine</a></h3>
-      <p><strong>Optimisation under disruption</strong></p>
-      <p>Turns disruption inputs into structured scenarios and uses a deterministic SciPy HiGHS linear-programming backend to model reserve drawdown and procurement decisions under supply, capacity, cost, and safety constraints.</p>
-      <p><sub>Python · FastAPI · SciPy HiGHS · React · TypeScript · Gemini</sub></p>
-      <p><a href="https://energy-resilience-decision-engine.vercel.app">Demo</a> · <em>Scenario outputs depend on explicit assumptions; they are not forecasts. The hosted walkthrough uses a simplified visual model.</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/dhanush708/khatalens">04 · KhataLens</a></h3>
-      <p><strong>Human-reviewed AI ledger digitisation</strong></p>
-      <p>Explores handwritten ledger extraction with Amazon Bedrock, schema validation, and a human approval step before confirmed entries are stored. Reminders are drafted for review rather than automatically sent.</p>
-      <p><sub>Python · AWS Lambda · Bedrock · S3 · DynamoDB · React · Pydantic</sub></p>
-      <p><em>The documented 100% F1 result is from 25 synthetic rows across five sample ledgers—not a real-world accuracy claim.</em></p>
-    </td>
-  </tr>
-</table>
+### [ALOY — local-first agent runtime](https://github.com/dhanush708/ALOY-Core)
 
-## More engineering work
+A locally operated AI runtime built around an asynchronous event-driven core. It combines model routing through Ollama, hybrid retrieval with SQLite FTS5 and vector search, multi-agent state machines, persistent memory, and permission-gated tools.
 
-| Project | What it demonstrates |
-|---|---|
-| [RELEVA](https://github.com/dhanush708/releva-simulation) | Three.js physics and kinematics simulation of a variable-cam passive hand-orthosis concept. A computational demonstrator only—not a clinically validated device. [Demo](https://releva-simulation.vercel.app) |
-| [Mini Checkout Browser Tests](https://github.com/dhanush708/mini-checkout-browser-tests) | Playwright test design, regression testing, mutation checks, and cross-browser verification. Project records document 30/30 cross-browser passes and 100/100 repeated runs. |
-| [LogLens](https://github.com/dhanush708/loglens) | Deterministic log-template normalisation and baseline comparison for explainable anomaly signals. Rule-based, not machine learning. |
-| [Autonomous Disaster Management System](https://github.com/dhanush708/Autonomous-Disaster-Management-System) | Team-built embedded/software prototype combining ESP32 sensor inputs, Python hazard logic, confidence states, and a human verification workflow. |
-| [Vehicle Classification AI](https://github.com/dhanush708/vehicle-classification-ai) | Team computer-vision project using MobileNetV2 and Flask for five-class vehicle classification. The reported 91.16% accuracy is on its validation dataset. |
-| [Hostel Hub](https://github.com/dhanush708/hostel-hub) | Flutter + Firebase prototype for meal intentions, complaints, and lost-and-found records. |
+<code>Python</code> / <code>FastAPI</code> / <code>Ollama</code> / <code>SQLite</code> / <code>FTS5</code> / <code>Vector retrieval</code>
 
-## Tools I use
+<sub>Implementation: <a href="https://github.com/dhanush708/ALOY-Core">ALOY-Core</a> · Project documentation: <a href="https://github.com/dhanush708/ALOY">ALOY</a></sub>
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+### [VisionVault AI — video intelligence and compression](https://github.com/dhanush708/VisionVault-AI)
 
-**AI, backend & data**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat-square&logo=ollama&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+A frame-aware video workflow that analyses motion, noise, sharpness, brightness, entropy, and scene complexity before encoding with FFmpeg and H.265. Quality comparisons use SSIM and PSNR rather than file size alone.
 
-**Frontend, media & quality**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<code>Python</code> / <code>FastAPI</code> / <code>OpenCV</code> / <code>FFmpeg</code> / <code>H.265</code> / <code>React</code>
 
-## How I approach engineering
+<sub>The shipped enhancement path uses FFmpeg filters; model-based super-resolution is not currently implemented.</sub>
 
-- **Evidence before claims.** Keep measurements, assumptions, and simulations clearly separated.
-- **Make failure visible.** Prefer explicit error states over silent fallback or misleading success.
-- **Keep humans in control.** Uncertain or consequential outputs should be reviewable before they change persistent data or trigger an action.
-- **Test the behaviour that matters.** Include edge cases, regression tests, and repeatability checks—not just a happy-path demo.
+### [Energy Resilience Decision Engine](https://github.com/dhanush708/energy-resilience-decision-engine)
 
-## Currently exploring
+A decision-support system that converts disruption inputs into structured scenarios, then uses a deterministic SciPy HiGHS optimisation model to evaluate reserve drawdown and procurement under explicit constraints.
 
-Entity resolution, reproducible ML evaluation, PostgreSQL transaction behaviour, and reliable data-intensive backend systems.
+<code>Python</code> / <code>FastAPI</code> / <code>SciPy HiGHS</code> / <code>React</code> / <code>TypeScript</code> / <code>Gemini</code>
+
+<sub>The hosted walkthrough is a simplified exhibit; the optimisation model is in the backend. Outputs depend on stated assumptions, not forecasts.</sub>
+
+### [KhataLens — human-reviewed ledger digitisation](https://github.com/dhanush708/khatalens)
+
+An AI-assisted ledger workflow using AWS services and schema validation to turn handwritten entries into reviewable records. A person approves entries before they are persisted; reminder messages are drafts, not automatic sends.
+
+<code>Python</code> / <code>AWS Lambda</code> / <code>Bedrock</code> / <code>S3</code> / <code>DynamoDB</code> / <code>Pydantic</code>
+
+<sub>The reported 100% F1 score was measured on 25 synthetic ledger rows. It is not a real-world accuracy claim.</sub>
+
+## Engineering evidence
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <strong>30 / 30</strong><br />
+        Cross-browser checks recorded<br />
+        <sub>Chromium · Firefox · WebKit</sub>
+      </td>
+      <td align="center" width="50%">
+        <strong>100 / 100</strong><br />
+        Repeated stability runs recorded<br />
+        <sub>Mini Checkout Browser Tests</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<sub>These are results documented by the <a href="https://github.com/dhanush708/mini-checkout-browser-tests">Mini Checkout Browser Tests</a> project, not a claim about production traffic or a third-party certification.</sub>
+
+## More work
+
+<details>
+  <summary><strong>Simulation, reliability, embedded systems, and other builds</strong></summary>
+  <br />
+
+  **[RELEVA](https://github.com/dhanush708/releva-simulation)** — Three.js-based mechanical and kinematic simulation of a variable-cam passive hand-orthosis concept. A computational demonstrator, not a clinically validated device.
+
+  **[LogLens](https://github.com/dhanush708/loglens)** — Deterministic log-template normalisation and baseline anomaly signals. Rule-based analysis, not machine learning.
+
+  **[Autonomous Disaster Management System](https://github.com/dhanush708/Autonomous-Disaster-Management-System)** — Team-built embedded/software prototype combining ESP32 sensor input, Python hazard logic, and a human verification workflow.
+
+  **[Vehicle Classification AI](https://github.com/dhanush708/vehicle-classification-ai)** — Team computer-vision project using MobileNetV2 and Flask for five-class classification. The reported accuracy is on the project's validation dataset.
+
+</details>
+
+## Toolchain
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,react,fastapi,sqlite,postgres,docker,aws,linux,git,flutter&perline=11" alt="Python, TypeScript, React, FastAPI, SQLite, PostgreSQL, Docker, AWS, Linux, Git, and Flutter" />
+</div>
+
+## Engineering principles
+
+- **Make behaviour inspectable.** Important decisions should leave evidence.
+- **Separate model judgement from system guarantees.** Use deterministic checks where correctness matters.
+- **Fail visibly.** No silent success, hidden fallback, or pretend automation.
+- **Keep consequential actions reviewable.** Human approval belongs before irreversible changes.
 
 ---
 
 <div align="center">
-  <strong>Interested in building dependable AI and backend systems.</strong>
-  <br />
-  <a href="https://dhanush-portfolio-topaz.vercel.app">See my portfolio</a>
+  <strong>Interested in AI infrastructure, backend engineering, and reliable intelligent systems.</strong>
+  <br /><br />
+  <a href="https://dhanush-portfolio-topaz.vercel.app">Portfolio</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/dhanush-anbu-458651351/">Connect on LinkedIn</a>
+  <a href="https://www.linkedin.com/in/dhanush-anbu-458651351/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/dhanush708">GitHub</a>
 </div>
-
