@@ -60,11 +60,11 @@
     <circle cx="930" cy="190" r="126" stroke="#5bc6ae" stroke-opacity=".08" stroke-dasharray="2 8"/>
     <g id="orbital-a" stroke="#8fe7cb" stroke-opacity=".56">
       <ellipse cx="930" cy="190" rx="174" ry="54" stroke-width="1.2" transform="rotate(-28 930 190)"/>
-      <animateTransform attributeName="transform" type="rotate" from="-28 930 190" to="332 930 190" dur="38s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="-28 930 190" to="332 930 190" dur="8s" repeatCount="indefinite"/>
     </g>
     <g id="orbital-b" stroke="#75bdf0" stroke-opacity=".37">
       <ellipse cx="930" cy="190" rx="164" ry="67" stroke-width="1" transform="rotate(58 930 190)"/>
-      <animateTransform attributeName="transform" type="rotate" from="58 930 190" to="-302 930 190" dur="52s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="58 930 190" to="-302 930 190" dur="8s" repeatCount="indefinite"/>
     </g>
   </g>
 
@@ -73,13 +73,13 @@
     <ellipse rx="118" ry="36" stroke-opacity=".56" stroke-width="1"/>
     <ellipse rx="118" ry="72" stroke-opacity=".36" stroke-width=".9"/>
     <ellipse rx="78" ry="118" stroke-opacity=".67" stroke-width="1.1">
-      <animate attributeName="rx" values="78;7;78" keyTimes="0;.5;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="rx" values="78;7;78" keyTimes="0;.5;1" dur="8s" repeatCount="indefinite"/>
     </ellipse>
     <ellipse rx="42" ry="118" stroke-opacity=".4" stroke-width="1">
-      <animate attributeName="rx" values="42;112;42" keyTimes="0;.5;1" dur="9s" begin="-4.5s" repeatCount="indefinite"/>
+      <animate attributeName="rx" values="42;112;42" keyTimes="0;.5;1" dur="8s" begin="-4.5s" repeatCount="indefinite"/>
     </ellipse>
     <ellipse rx="106" ry="118" stroke-opacity=".27" stroke-width=".8">
-      <animate attributeName="rx" values="106;16;106" keyTimes="0;.5;1" dur="12s" begin="-2s" repeatCount="indefinite"/>
+      <animate attributeName="rx" values="106;16;106" keyTimes="0;.5;1" dur="8s" begin="-2s" repeatCount="indefinite"/>
     </ellipse>
     <path d="M-102 -59L-35 -108L44 -94L104 -35L91 48L35 108L-53 91L-109 16Z" stroke-opacity=".48" stroke-width=".9"/>
     <path d="M-102 -59L35 108M-35 -108L91 48M44 -94L-109 16M104 -35L-53 91M-118 0L118 0" stroke-opacity=".22" stroke-width=".8"/>
@@ -101,10 +101,10 @@
 
   <g>
     <circle r="8" fill="#9af1d0" fill-opacity=".22">
-      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto"><mpath href="#satellitePath"/></animateMotion>
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto"><mpath href="#satellitePath"/></animateMotion>
     </circle>
     <circle r="3" fill="#c4ffe7" filter="url(#softGlow)">
-      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto"><mpath href="#satellitePath"/></animateMotion>
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto"><mpath href="#satellitePath"/></animateMotion>
     </circle>
   </g>
 
