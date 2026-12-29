@@ -63,4 +63,13 @@ with tempfile.TemporaryDirectory() as tmp:
         disposal=1,
     )
 
+# Switch the README to the rendered GIF after a successful render.
+readme_path = ROOT / "README.md"
+readme = readme_path.read_text(encoding="utf-8")
+readme = readme.replace(
+    '<a href="./assets/profile-banner.svg" title="Open the animated vector source"><img src="./assets/profile-banner.svg" alt="Dhanush — AI systems and backend engineering" width="100%" /></a>',
+    '<a href="./assets/profile-banner.svg" title="Open the vector source"><img src="./assets/profile-hero.gif" alt="Animated 3D network core — Dhanush, AI systems and backend engineering" width="100%" /></a>',
+)
+readme_path.write_text(readme, encoding="utf-8")
+
 print(f"Rendered {FRAME_COUNT} frames to {OUTPUT} ({OUTPUT.stat().st_size:,} bytes)")
