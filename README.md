@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="./assets/profile-banner.svg" title="Open the vector banner source"><img src="./assets/profile-hero.gif" alt="Animated 3D network core — Dhanush, AI systems and backend engineering" width="100%" /></a>
+  <a href="./assets/profile-banner.svg" title="Open the animated vector source"><img src="./assets/profile-banner.svg" alt="Dhanush — AI systems and backend engineering" width="100%" /></a>
   <br />
   <a href="https://dhanush-portfolio-topaz.vercel.app">PORTFOLIO ↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
