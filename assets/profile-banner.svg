@@ -1,54 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Dhanush — Engineering systems that show their work</title>
-  <desc id="desc">Dark technical banner with a modular node-and-connection diagram, highlighting AI systems, backend engineering, computer vision, and quality engineering.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Dhanush — AI systems and backend engineering</title>
+  <desc id="desc">A dark technical profile banner with restrained typography and an animated three-dimensional wireframe network sphere.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10151d"/>
-      <stop offset="0.62" stop-color="#151d29"/>
-      <stop offset="1" stop-color="#10151d"/>
+      <stop offset="0" stop-color="#080e16"/>
+      <stop offset=".58" stop-color="#111c27"/>
+      <stop offset="1" stop-color="#09131d"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9ef0bd"/>
-      <stop offset="1" stop-color="#74c6ff"/>
+    <radialGradient id="atmosphere">
+      <stop offset="0" stop-color="#1d9b87" stop-opacity=".25"/>
+      <stop offset=".62" stop-color="#157c86" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#06101a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a8f3ce"/>
+      <stop offset=".55" stop-color="#69d6c4"/>
+      <stop offset="1" stop-color="#72b9f3"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8ea0b9" stroke-opacity=".08" stroke-width="1"/>
+      <path d="M32 0H0V32" fill="none" stroke="#9db3c5" stroke-opacity=".075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#a7d7d0" fill-opacity=".2"/>
     </pattern>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <path id="satellitePath" d="M765 181 C810 38 1036 28 1090 173 C1134 291 914 340 801 244 C762 211 753 198 765 181"/>
   </defs>
-  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
-  <path d="M0 256H1200" stroke="#9aa9bc" stroke-opacity=".12"/>
-  <path d="M0 42H1200" stroke="#9aa9bc" stroke-opacity=".08"/>
-  <g transform="translate(810 32)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M70 75L180 35L288 88L365 42M70 75L90 186L205 230L288 160L365 42M180 35L205 230M288 88L288 160M90 186L35 240" stroke="#7ed8b0" stroke-opacity=".38" stroke-width="2"/>
-    <path d="M70 75L180 35L288 88L365 42" stroke="url(#accent)" stroke-width="2.5"/>
-    <path d="M365 42L420 110L390 210L288 160" stroke="#81bfff" stroke-opacity=".34" stroke-width="2" stroke-dasharray="5 8"/>
-    <g filter="url(#glow)">
-      <circle cx="70" cy="75" r="8" fill="#9ef0bd" stroke="none"/>
-      <circle cx="180" cy="35" r="6" fill="#74c6ff" stroke="none"/>
-      <circle cx="288" cy="88" r="10" fill="#9ef0bd" stroke="none"/>
-      <circle cx="365" cy="42" r="6" fill="#74c6ff" stroke="none"/>
-      <circle cx="90" cy="186" r="6" fill="#74c6ff" stroke="none"/>
-      <circle cx="205" cy="230" r="8" fill="#9ef0bd" stroke="none"/>
-      <circle cx="288" cy="160" r="6" fill="#74c6ff" stroke="none"/>
-      <circle cx="420" cy="110" r="5" fill="#f4bc78" stroke="none"/>
-      <circle cx="390" cy="210" r="5" fill="#f4bc78" stroke="none"/>
-      <circle cx="35" cy="240" r="5" fill="#f4bc78" stroke="none"/>
-    </g>
-    <g stroke="#b4c2d4" stroke-opacity=".22" stroke-width="1">
-      <circle cx="70" cy="75" r="17"/><circle cx="288" cy="88" r="21"/><circle cx="205" cy="230" r="17"/>
-    </g>
-  </g>
+
+  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#grid)"/>
+  <ellipse cx="930" cy="185" rx="260" ry="210" fill="url(#atmosphere)"/>
+  <rect x="22" y="22" width="1156" height="336" rx="15" fill="none" stroke="#b3c8d8" stroke-opacity=".2"/>
+  <path d="M61 44V336" stroke="#91ebc2" stroke-width="2"/>
+  <path d="M61 313H1138" stroke="#9db3c5" stroke-opacity=".2"/>
+
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="72" y="78" fill="#9ef0bd" font-size="14" font-weight="700" letter-spacing="3.4">AI SYSTEMS  /  BACKEND  /  ENGINEERING</text>
-    <text x="68" y="164" fill="#f4f7fb" font-size="72" font-weight="800" letter-spacing="-2.6">DHANUSH<span fill="#9ef0bd">.</span></text>
-    <text x="74" y="207" fill="#d4deeb" font-size="23" font-weight="500" letter-spacing=".2">Engineering systems that show their work.</text>
-    <rect x="74" y="239" width="46" height="3" rx="1.5" fill="url(#accent)"/>
-    <text x="134" y="246" fill="#9eacbf" font-size="13" font-weight="600" letter-spacing="1.6">LOCAL-FIRST AI  ·  COMPUTER VISION  ·  RELIABLE SOFTWARE</text>
+    <text x="88" y="76" fill="#91ebc2" font-size="12" font-weight="700" letter-spacing="2.8">DHANUSH  /  ENGINEERING PROFILE</text>
+    <text x="83" y="169" fill="#f1f6fa" font-size="68" font-weight="750" letter-spacing="-2.8">Dhanush<tspan fill="#91ebc2">.</tspan></text>
+    <text x="88" y="218" fill="#c7d6e1" font-size="20" font-weight="500">AI systems  ·  backend engineering</text>
+    <text x="88" y="250" fill="#8198aa" font-size="14">Local-first AI. Reliable software. Measurable behaviour.</text>
+    <g font-size="10" font-weight="700" letter-spacing="1.1">
+      <rect x="88" y="280" width="78" height="24" rx="5" fill="#142932" stroke="#75d8bc" stroke-opacity=".5"/>
+      <text x="127" y="296" fill="#b0ead2" text-anchor="middle">BUILD</text>
+      <rect x="178" y="280" width="91" height="24" rx="5" fill="#142932" stroke="#75d8bc" stroke-opacity=".5"/>
+      <text x="223.5" y="296" fill="#b0ead2" text-anchor="middle">MEASURE</text>
+      <rect x="281" y="280" width="82" height="24" rx="5" fill="#142932" stroke="#75d8bc" stroke-opacity=".5"/>
+      <text x="322" y="296" fill="#b0ead2" text-anchor="middle">VERIFY</text>
+    </g>
+    <g fill="#7e96a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1">
+      <text x="88" y="337">ARTIFICIAL INTELLIGENCE  /  SYSTEMS ENGINEERING  /  COMPUTER VISION</text>
+      <text x="1110" y="337" text-anchor="end">INDEPENDENT BUILDER  ·  2026</text>
+    </g>
   </g>
-  <text x="1126" y="291" text-anchor="end" fill="#718197" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.4">BUILD / VERIFY / EXPLAIN</text>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M695 190H1140" stroke="#82c9bd" stroke-opacity=".12" stroke-dasharray="2 7"/>
+    <circle cx="930" cy="190" r="145" stroke="#5bc6ae" stroke-opacity=".1"/>
+    <circle cx="930" cy="190" r="126" stroke="#5bc6ae" stroke-opacity=".08" stroke-dasharray="2 8"/>
+    <g id="orbital-a" stroke="#8fe7cb" stroke-opacity=".56">
+      <ellipse cx="930" cy="190" rx="174" ry="54" stroke-width="1.2" transform="rotate(-28 930 190)"/>
+      <animateTransform attributeName="transform" type="rotate" from="-28 930 190" to="332 930 190" dur="38s" repeatCount="indefinite"/>
+    </g>
+    <g id="orbital-b" stroke="#75bdf0" stroke-opacity=".37">
+      <ellipse cx="930" cy="190" rx="164" ry="67" stroke-width="1" transform="rotate(58 930 190)"/>
+      <animateTransform attributeName="transform" type="rotate" from="58 930 190" to="-302 930 190" dur="52s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g id="network-core" transform="translate(930 190)" fill="none" stroke="url(#mint)" stroke-linecap="round">
+    <circle r="118" stroke-opacity=".48" stroke-width="1.35"/>
+    <ellipse rx="118" ry="36" stroke-opacity=".56" stroke-width="1"/>
+    <ellipse rx="118" ry="72" stroke-opacity=".36" stroke-width=".9"/>
+    <ellipse rx="78" ry="118" stroke-opacity=".67" stroke-width="1.1">
+      <animate attributeName="rx" values="78;7;78" keyTimes="0;.5;1" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="42" ry="118" stroke-opacity=".4" stroke-width="1">
+      <animate attributeName="rx" values="42;112;42" keyTimes="0;.5;1" dur="9s" begin="-4.5s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="106" ry="118" stroke-opacity=".27" stroke-width=".8">
+      <animate attributeName="rx" values="106;16;106" keyTimes="0;.5;1" dur="12s" begin="-2s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M-102 -59L-35 -108L44 -94L104 -35L91 48L35 108L-53 91L-109 16Z" stroke-opacity=".48" stroke-width=".9"/>
+    <path d="M-102 -59L35 108M-35 -108L91 48M44 -94L-109 16M104 -35L-53 91M-118 0L118 0" stroke-opacity=".22" stroke-width=".8"/>
+    <path d="M-79 -88L0 -118L81 -86L118 0L78 87L0 118L-82 84L-118 0Z" stroke="#d1fff0" stroke-opacity=".22" stroke-width=".8" stroke-dasharray="2 7"/>
+    <circle r="25" fill="#72d7bf" fill-opacity=".07" stroke="#a9f8d9" stroke-opacity=".65" stroke-width="1"/>
+    <circle r="9" fill="#9af1d0" fill-opacity=".18" stroke="#b8ffe1" stroke-width="1.1" filter="url(#softGlow)">
+      <animate attributeName="r" values="8;13;8" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values=".12;.3;.12" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <g fill="#b9ffe4" stroke="none" filter="url(#softGlow)">
+      <circle cx="-73" cy="-65" r="2.5"/>
+      <circle cx="44" cy="-94" r="2.7"/>
+      <circle cx="105" cy="-35" r="2.2"/>
+      <circle cx="78" cy="87" r="2.4"/>
+      <circle cx="-53" cy="91" r="2.2"/>
+      <circle cx="-109" cy="16" r="2.1"/>
+    </g>
+  </g>
+
+  <g>
+    <circle r="8" fill="#9af1d0" fill-opacity=".22">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto"><mpath href="#satellitePath"/></animateMotion>
+    </circle>
+    <circle r="3" fill="#c4ffe7" filter="url(#softGlow)">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto"><mpath href="#satellitePath"/></animateMotion>
+    </circle>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.1" fill="#88a9b7">
+    <text x="760" y="58">RUNTIME / 01</text>
+    <text x="1089" y="284" fill="#8ce4c5" text-anchor="end">SYSTEMS / IN MOTION</text>
+    <path d="M760 66H842M1040 291H1110" stroke="#81d9c0" stroke-opacity=".36"/>
+  </g>
 </svg>
